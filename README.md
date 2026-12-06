@@ -7,8 +7,7 @@ A 100% pixel-perfect mobile frontend replica of the **UserTesting** contributor 
 ## 📱 Features & Matching Details
 
 1. **Splash Screen (Screen 6)**
-   - Royal UserTesting blue background (`#1B5AF9`).
-   - Authentic speech bubble with **"User"** in blue, tail pointing down, next to bold **"Testing®"** with registered trademark symbol.
+   - Uses `img/images.png` directly on matching royal blue background (`#305CFD`).
    - Smooth pulse animation on launch, auto-transitions to Home screen after 1.8s (or click anywhere to skip).
    - **Full Screen Pure View**: Splash screen chalne ke dauran bottom navigation bar (Home, Test history, Profile, More) poori tarah hide rehta hai, taki screen par sirf 100% blue UserTesting screen dikhe.
    - "🔄 Splash" button in top toolbar to replay the splash screen anytime.
@@ -28,14 +27,14 @@ A 100% pixel-perfect mobile frontend replica of the **UserTesting** contributor 
 3. **Test History Screen**
    - Header with bold **"Test history"** title.
    - Stats Summary Card:
-     - **Paid total (USD): $4** (with subtitle *"Pending $12"*)
+     - **Paid total (USD): $16** (with subtitle *"Pending $0"*)
      - **Total tests: 11**
    - Month Banner: **"Nov, 2026"**
      - Nov 13, 09:20 pm (`#34ea1f9f-661e-4c91-8c02-3e2fe388fbef`) with **~~$10~~** (strikethrough) `>`
      - Nov 13, 02:16 pm (`#43c442fd-ad7f-4c06-83dc-37bf36fc3dea`) with **~~$10~~** (strikethrough) `>`
-     - Nov 13, 09:49 am (`#7512faab-93ee-45ca-81c8-7bacd0f1e4d8`) `>` [Pending $10]
-     - Nov 13, 07:17 am (`#9c17eb4c-233b-4c46-a525-c78c3c60c0d5`) `>` [Pending $1]
-     - Nov 11, 01:22 pm (`#a590df0f-feab-4784-aaeb-c3a447824612`) `>` [Pending $1]
+     - Nov 13, 09:49 am (`#7512faab-93ee-45ca-81c8-7bacd0f1e4d8`) with **$10** `>` [Paid $10]
+     - Nov 13, 07:17 am (`#9c17eb4c-233b-4c46-a525-c78c3c60c0d5`) with **$1** `>` [Paid $1]
+     - Nov 11, 01:22 pm (`#a590df0f-feab-4784-aaeb-c3a447824612`) with **$1** `>` [Paid $1]
      - Nov 3, 09:23 pm (`#14f857bf-f8ce-4a2a-b0bb-70b5db837e08`) with **$1** `>` [Paid $1]
      - Nov 3, 01:29 pm (`#21966d22-2299-4643-a298-987b8bbe909d`) with **$1** `>` [Paid $1]
      - Nov 3, 01:18 pm (`#5e9a4d90-2ef4-45a2-9dc1-fe09f02ff9aa`) with **~~$10~~** (strikethrough) `>`
@@ -47,7 +46,7 @@ A 100% pixel-perfect mobile frontend replica of the **UserTesting** contributor 
 4. **PWA Mobile Install Support (App Icon)**
    - `manifest.json` aur `sw.js` (Service Worker) configured hai.
    - Mobile browser (Chrome / Safari / Edge) mein **"Install app"** ya **"Add to Home screen"** karne par rounded UserTesting app icon banta hai.
-   *(Note: Sabhi tests strictly $1 ya $10 ke hain - koi $4 test nahi hai. Paid Total = $1 + $1 + $1 + $1 = $4, aur Pending Total = $10 + $1 + $1 = $12).*
+   *(Note: Sabhi tests strictly $1 ya $10 ke hain - koi $4 test nahi hai. Paid Total = $10 + $1 + $1 + $1 + $1 + $1 + $1 = $16, aur Pending Total = $0).*
 
 4. **More Screen (Screen 7)**
    - **About** `>` (displays version 6.14.0 modal)

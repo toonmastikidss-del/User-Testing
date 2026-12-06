@@ -4,7 +4,7 @@
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#1B5AF9",
+  "background_color": "#305CFD",
   "theme_color": "#FFFFFF",
   "description": "UserTesting Contributor Mobile App Demo",
   "orientation": "portrait",

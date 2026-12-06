@@ -313,39 +313,39 @@ const testDetailsData = [
     testStatus: "Completed",
     type: "Survey"
   },
-  // Index 2: Nov 13, 09:49 am ($10 pending - 15 days payment: Nov 28)
+  // Index 2: Nov 13, 09:49 am ($10 Paid / 15 days payment: Nov 28, 2026)
   {
     date: "Nov 13, 2026",
     time: "09:49 am",
     hash: "7512faab-93ee-45ca-81c8-7bacd0f1e4d8",
-    paidUsd: "$0",
-    status: "Pending",
+    paidUsd: "$10",
+    status: "Paid",
     amount: "$10",
     paymentDate: "Nov 28, 2026",
     paypal: "guptaankit957036@gmail.com",
     testStatus: "Completed",
     type: "Survey"
   },
-  // Index 3: Nov 13, 07:17 am ($1 pending - 15 days payment: Nov 28)
+  // Index 3: Nov 13, 07:17 am ($1 Paid / 15 days payment: Nov 28, 2026)
   {
     date: "Nov 13, 2026",
     time: "07:17 am",
     hash: "9c17eb4c-233b-4c46-a525-c78c3c60c0d5",
-    paidUsd: "$0",
-    status: "Pending",
+    paidUsd: "$1",
+    status: "Paid",
     amount: "$1",
     paymentDate: "Nov 28, 2026",
     paypal: "guptaankit957036@gmail.com",
     testStatus: "Completed",
     type: "Survey"
   },
-  // Index 4: Nov 11, 01:22 pm ($1 pending - 15 days payment: Nov 26)
+  // Index 4: Nov 11, 01:22 pm ($1 Paid / 15 days payment: Nov 26, 2026)
   {
     date: "Nov 11, 2026",
     time: "01:22 pm",
     hash: "a590df0f-feab-4784-aaeb-c3a447824612",
-    paidUsd: "$0",
-    status: "Pending",
+    paidUsd: "$1",
+    status: "Paid",
     amount: "$1",
     paymentDate: "Nov 26, 2026",
     paypal: "guptaankit957036@gmail.com",

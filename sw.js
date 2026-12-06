@@ -1,11 +1,13 @@
 // Service Worker for UserTesting PWA
-const CACHE_NAME = 'usertesting-v1';
+const CACHE_NAME = 'usertesting-v2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './style.css',
   './app.js',
   './manifest.json',
+  './img/images.png',
+  './icons/splash-screen.png',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/apple-touch-icon.png',

@@ -157,7 +157,7 @@ html, body {
    SCREEN 0: SPLASH SCREEN
    ======================================================== */
 .splash-screen {
-  background-color: var(--ut-blue);
+  background-color: #305cfd;
   justify-content: center;
   align-items: center;
   z-index: 200;
@@ -165,62 +165,25 @@ html, body {
 }
 
 .splash-content {
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
   animation: splashPulse 1.8s ease-in-out infinite alternate;
 }
 
+.splash-logo-img {
+  width: 135%;
+  max-width: 560px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  pointer-events: none;
+}
+
 @keyframes splashPulse {
   0% { transform: scale(0.98); }
   100% { transform: scale(1.02); }
-}
-
-.ut-logo {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.ut-bubble {
-  position: relative;
-  background-color: #ffffff;
-  color: var(--ut-blue);
-  padding: 8px 18px 9px 18px;
-  border-radius: 12px;
-  font-size: 26px;
-  font-weight: 700;
-  letter-spacing: -0.5px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.ut-bubble-tail {
-  position: absolute;
-  bottom: -9px;
-  left: 45%;
-  width: 0;
-  height: 0;
-  border-left: 9px solid transparent;
-  border-right: 9px solid transparent;
-  border-top: 10px solid #ffffff;
-}
-
-.ut-word {
-  color: #ffffff;
-  font-size: 32px;
-  font-weight: 700;
-  letter-spacing: -0.5px;
-  display: inline-flex;
-  align-items: center;
-}
-
-.ut-word .registered {
-  font-size: 13px;
-  font-weight: 400;
-  margin-left: 3px;
-  vertical-align: super;
 }
 
 /* ========================================================
